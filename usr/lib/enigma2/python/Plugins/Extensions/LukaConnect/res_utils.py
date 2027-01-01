@@ -13,7 +13,7 @@ except ImportError:
     eSize = None
 
 SCALE_FACTOR = 4.0 / 3.0
-PLUGIN_VERSION = "1.6.0"
+PLUGIN_VERSION = "1.7.0"
 
 THEME_COLORS = {
     "cyan": {"hex": "#00E5FF", "rgb": (0, 229, 255), "label": "Cyan Neon"},
