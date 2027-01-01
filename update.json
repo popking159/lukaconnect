@@ -1,5 +1,7 @@
 {
     "version": "1.6.0",
-    "changelog": "- switched to universal pure-Python package (all architectures)\n- add option to select server, hosting site and audio language\n- add frosted glass backdrop cards and high-contrast list highlights\n- add All EPG List screen\n- add Romanian, Portuguese and Bulgarian subtitles\n- faster stream resolution and /plp/ segment fix\n- fix updater version comparison",
-    "script_url": "https://raw.githubusercontent.com/popking159/lukaconnect/main/myinstaller.sh"
+    "changelog": "- added Python 3.15 support (validated across Python 3.12 - 3.15)\n- switched to universal pure-Python package (Architecture: all)\n- automated GitHub Releases builds and latest-release installer downloads\n- added server, hosting site and preferred audio language selection\n- added frosted glass backdrop cards and high-contrast list highlights\n- added All EPG List screen\n- added Romanian, Portuguese and Bulgarian subtitle support\n- faster stream resolution and /plp/ segment header stripping fix\n- fixed updater version comparison for trailing zeros",
+    "script_url": "https://raw.githubusercontent.com/popking159/lukaconnect/main/myinstaller.sh",
+    "release_url": "https://github.com/popking159/lukaconnect/releases/latest",
+    "download_url": "https://github.com/popking159/lukaconnect/releases/latest/download/enigma2-plugin-extensions-lukaconnect_all.ipk"
 }

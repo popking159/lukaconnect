@@ -1,0 +1,26 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Legacy compiled artifacts
+*.so
+*.c
+*.o
+
+# Build outputs
+dist/
+build/
+*.ipk
+
+# Runtime-generated skin cache PNGs
+usr/lib/enigma2/python/Plugins/Extensions/LukaConnect/skins/glass_*.png
+usr/lib/enigma2/python/Plugins/Extensions/LukaConnect/skins/sel2_*.png
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
